@@ -36,7 +36,7 @@
 | 7 | `grid_logreg`, `grid_svc`, `top10` |
 | 8 | `final_model` (обученный пайплайн), `final_name` |
 | 9 | `calibrated_model`, `ece(y, p, n_bins=10)`, `mce(y, p, n_bins=10)` |
-| 12 | `preprocessor.joblib`, `calibrated_model.joblib`, `selected_features.json` (в папке проекта, без `os`) |
+| 12 | `preprocessor.joblib`, `calibrated_model.joblib`, `selected_features.joblib` (в папке проекта, без `os` и `json`) |
 
 ## Задачи
 
@@ -45,7 +45,7 @@
 - [ ] **Раздел 3.** Двойное стратифицированное разбиение. Проверка: доли кликов совпадают до 0,005; `X_train.index` ⊂ индекса `train_eda`.
 - [ ] **Раздел 4.** Два трансформера и препроцессор. Проверка: после `fit` на train нет NaN; кодировщик на train даёт OOF-значения, отличные от `transform`.
 - [ ] **Раздел 5.** Фильтр Спирмена + выбор k по CV; `VarianceThreshold(0.001)`; жадное обратное удаление; итог `SELECTED_FEATURES`.
-- [ ] **Раздел 6.** Dummy / LogReg / SVC на `cv`; замер времени SVC, при > 120 с обучаем на подвыборке.
+- [ ] **Раздел 6.** Dummy / LogReg / SVC на `cv`; замер времени SVC через `%%time`, при > 120 с обучаем на подвыборке.
 - [ ] **Раздел 7.** GridSearchCV с сетками из спецификации; топ-10.
 - [ ] **Раздел 8.** Обучение на train; на тесте PR-AUC, Brier, Log Loss; веса.
 - [ ] **Раздел 9.** Кривые; сигмоида для SVC; isotonic `cv='prefit'` на calib; Brier, ECE, MCE.
