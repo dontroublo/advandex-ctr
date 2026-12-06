@@ -46,7 +46,7 @@
 - [x] **Раздел 4.** Препроцессор на классах sklearn. Проверка: после `fit` на train нет NaN; кодировщик на train даёт OOF-значения, отличные от `transform`.
 - [x] **Раздел 5.** Фильтр Спирмена + выбор k по CV (k = 20); `VarianceThreshold(0.001)`; обёртка `RFECV` из sklearn; итог `SELECTED_FEATURES` — 15 признаков.
 - [x] **Раздел 6.** Dummy / LogReg / SVC на `cv`; SVC на полном train (~47 с на 5 фолдов).
-- [x] **Раздел 7.** GridSearchCV: LogReg C × class_weight × smooth (24), SVC C × class_weight (6); лучший LogReg C=0.1, smooth=10, PR-AUC 0,431; SVC C=0.01 balanced 0,425.
+- [x] **Раздел 7.** GridSearchCV: LogReg C × class_weight × smooth (24), SVC C × class_weight (6); лучший LogReg C=0.1, smooth=10, PR-AUC 0,431; SVC на подвыборке 10 000 строк (на платформе полный train шёл слишком долго): C=0.1 balanced 0,414.
 - [x] **Раздел 8.** LogReg, SVC и Dummy на train; тест: LogReg PR-AUC 0,408, Brier 0,124; веса с оговорками про шкалы.
 - [x] **Раздел 9.** Кривые; сигмоида для SVC; isotonic через `FrozenEstimator` на calib; Brier, ECE, MCE. LogReg уже откалибрована (ECE 0,008 → 0,011), SVC: Brier 0,203 → 0,124.
 - [x] **Раздел 10.** Таблица до/после (Dummy, LogReg, SVC; Brier, ECE, MCE, Log Loss, PR-AUC) + вывод.
