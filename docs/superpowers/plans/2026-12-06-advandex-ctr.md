@@ -49,7 +49,7 @@
 - [x] **Раздел 7.** GridSearchCV: LogReg C × class_weight × smooth (24), SVC C × class_weight (6); лучший LogReg C=0.1, smooth=10, PR-AUC 0,431; SVC C=0.01 balanced 0,425.
 - [x] **Раздел 8.** LogReg, SVC и Dummy на train; тест: LogReg PR-AUC 0,408, Brier 0,124; веса с оговорками про шкалы.
 - [x] **Раздел 9.** Кривые; сигмоида для SVC; isotonic через `FrozenEstimator` на calib; Brier, ECE, MCE. LogReg уже откалибрована (ECE 0,008 → 0,011), SVC: Brier 0,203 → 0,124.
-- [ ] **Раздел 10.** Таблица до/после + вывод.
+- [x] **Раздел 10.** Таблица до/после (Dummy, LogReg, SVC; Brier, ECE, MCE, Log Loss, PR-AUC) + вывод.
 - [ ] **Раздел 11.** Итоговая таблица, выводы, рекомендации.
 - [ ] **Раздел 12.** Сохранение, загрузка, `np.allclose` предсказаний.
 - [ ] **Финал.** Проверка на платформе, README для портфолио.
