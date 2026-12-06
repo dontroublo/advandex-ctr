@@ -36,7 +36,7 @@
 | 7 | `grid_logreg`, `grid_svc`, `top10` |
 | 8 | `final_model` (обученный пайплайн), `final_name` |
 | 9 | `calibrated_model`, `ece(y, p, n_bins=10)`, `mce(y, p, n_bins=10)` |
-| 12 | `models/preprocessor.joblib`, `models/calibrated_model.joblib`, `models/selected_features.json` |
+| 12 | `preprocessor.joblib`, `calibrated_model.joblib`, `selected_features.json` (в папке проекта, без `os`) |
 
 ## Задачи
 
