@@ -46,7 +46,7 @@
 - [x] **Раздел 4.** Препроцессор на классах sklearn. Проверка: после `fit` на train нет NaN; кодировщик на train даёт OOF-значения, отличные от `transform`.
 - [x] **Раздел 5.** Фильтр Спирмена + выбор k по CV (k = 20); `VarianceThreshold(0.001)`; обёртка `RFECV` из sklearn; итог `SELECTED_FEATURES` — 15 признаков.
 - [x] **Раздел 6.** Dummy / LogReg / SVC на `cv`; SVC на полном train (~47 с на 5 фолдов).
-- [ ] **Раздел 7.** GridSearchCV с сетками из спецификации; топ-10.
+- [x] **Раздел 7.** GridSearchCV: LogReg C × class_weight × smooth (24), SVC C × class_weight (6); лучший LogReg C=0.1, smooth=10, PR-AUC 0,431; SVC C=0.01 balanced 0,425.
 - [ ] **Раздел 8.** Обучение на train; на тесте PR-AUC, Brier, Log Loss; веса.
 - [ ] **Раздел 9.** Кривые; сигмоида для SVC; isotonic `cv='prefit'` на calib; Brier, ECE, MCE.
 - [ ] **Раздел 10.** Таблица до/после + вывод.
